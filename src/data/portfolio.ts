@@ -21,17 +21,18 @@ const profile: Profile = {
   name: 'Brandon Ng',
   // Cycled through with a typewriter effect in the hero.
   roles: [
-    'Software Engineer',
+    'Data Engineer',
     'Machine Learning Engineer',
+    'AI Agent Builder',
     'Full-Stack Developer',
-    'NUS Master Student',
   ],
-  tagline: 'I build machine-learning systems and the products around them.',
+  tagline: 'I build AI systems that run real infrastructure, from edge cameras to LLM agents.',
   about:
-    'I have industrial experience in full-stack development and machine learning, ' +
-    'spanning computer vision, OCR, and natural language processing. I also enjoy ' +
-    'managing projects and translating fuzzy user requirements into shipped features. ' +
-    "I'm comfortable across JavaScript, C++, Go, and Java — but Python is home.",
+    "I'm a Data Engineer at Changi Airport Group, where I built the digital twin of the " +
+    "airport's engineering assets: the telemetry pipelines, the AWS infrastructure, the " +
+    'reliability models, and Ask E&D, an AI assistant that engineers use to diagnose faults. ' +
+    'Before that I shipped computer vision and OCR at AI Singapore, and NLP at Shopee and GovTech. ' +
+    'I hold a Master of Computing in AI from NUS. Python is home; TypeScript and Terraform are close by.',
   location: 'Singapore',
   email: 'nwjbrandon@gmail.com',
   // Drop a PDF into the `public/` folder and point this at it (e.g. '/resume.pdf'),
@@ -46,22 +47,42 @@ const socials: SocialLink[] = [
 ];
 
 const skills: SkillGroup[] = [
-  { label: 'Languages', items: ['Python', 'JavaScript / TypeScript', 'C++', 'Go', 'Java'] },
-  { label: 'Machine Learning', items: ['PyTorch', 'Computer Vision', 'NLP', 'OCR'] },
-  { label: 'Cloud & Infra', items: ['AWS', 'Terraform', 'Kubernetes', 'Docker'] },
-  { label: 'Web', items: ['React', 'Node.js', 'REST APIs'] },
+  { label: 'Languages', items: ['Python', 'TypeScript / JavaScript', 'SQL', 'C++', 'Go'] },
+  {
+    label: 'AI & ML',
+    items: ['LLM Agents', 'MCP', 'RAG', 'Knowledge Graphs', 'PyTorch', 'YOLO', 'Computer Vision', 'NLP'],
+  },
+  {
+    label: 'Data & Cloud',
+    items: ['AWS', 'Terraform', 'PostgreSQL / pgvector', 'MongoDB', 'Neptune', 'Docker', 'Kubernetes'],
+  },
+  { label: 'Web & Edge', items: ['React', 'FastAPI', 'NVIDIA Jetson', 'TensorRT'] },
 ];
 
 const experiences: Experience[] = [
   {
+    role: 'Data Engineer',
+    company: 'Changi Airport Group',
+    // TODO: replace [Start Month YYYY] with the start date.
+    period: '[Start Month YYYY] — Present',
+    highlights: [
+      "Architected and built a digital twin of the airport's engineering assets: a React console, 7 FastAPI services and 15 AWS Lambda workers, across 436 merged PRs.",
+      'Built Ask E&D, an agentic AI assistant on Amazon Bedrock that calls 60+ MCP tools with each user’s own permissions and cites the exact sentence it relied on.',
+      'Built a knowledge graph of equipment, faults and incidents that cut the assistant’s tool calls by 3x and its answer time by half.',
+      'Scored asset health with per-fleet Weibull reliability models and flagged unusual readings with an unsupervised wavelet-based test.',
+      'Shipped 3 edge computer vision systems on NVIDIA Jetson for baggage handling and a kinetic sculpture.',
+    ],
+    tags: ['LLM Agents', 'AWS', 'Terraform', 'Python', 'TypeScript', 'Computer Vision'],
+  },
+  {
     role: 'Software Engineer',
     company: 'AI Singapore',
-    period: 'Jun 2022 — Present',
+    period: 'Jun 2022 — Apr 2024',
     highlights: [
-      'Developed scalable computer-vision algorithms to support online exam grading.',
-      'Trained OCR models on self-annotated handwriting datasets.',
-      'Deployed AWS resources with Terraform, compliant with NUS IT security.',
-      'Demonstrated product features and gathered feedback and requirements.',
+      'Built computer vision algorithms to align exam scripts and grade multiple-choice answers.',
+      'Trained CRNN models on a self-annotated dataset to read handwriting with 95% accuracy.',
+      'Led DevOps with Terraform on AWS, cutting operating costs by 30%.',
+      'Onboarded external clients and schools with demos and requirement gathering.',
     ],
     tags: ['Computer Vision', 'OCR', 'AWS', 'Terraform', 'Python'],
   },
@@ -109,6 +130,29 @@ const experiences: Experience[] = [
 
 const projects: Project[] = [
   {
+    title: 'Ask E&D — AI Assistant for Airport Engineers',
+    context: 'Changi Airport Group',
+    period: '2026',
+    highlights: [
+      'One Bedrock agent answers from live telemetry, attachments, engineering documents and a knowledge graph.',
+      'Every tool call runs as the asking user, so the assistant can never see more than they can.',
+      'An LLM-judged evaluation suite measures each change to retrieval, tools, prompts or models.',
+    ],
+    tags: ['Amazon Bedrock', 'MCP', 'RAG', 'Neptune', 'pgvector'],
+    link: null,
+  },
+  {
+    title: 'Baggage Induction Violation Detector',
+    context: 'Changi Airport Group',
+    period: '2025 — 2026',
+    highlights: [
+      'Detects and tracks every bag on the belt with YOLO and ByteTrack on an NVIDIA Jetson.',
+      'Flags 6 violation types, including poor spacing, missing tubs and misaligned bags, on a live dashboard.',
+    ],
+    tags: ['YOLO', 'ByteTrack', 'Edge AI', 'Jetson'],
+    link: null,
+  },
+  {
     title: 'Teleoperated Robotic Arm via 3D Pose Estimation',
     context: 'CG4001 B.Eng. Dissertation',
     period: 'Aug 2021 — Apr 2022',
@@ -147,7 +191,7 @@ const awards: Award[] = [
   {
     title: "Dean's List, AY2021/2022 Semester 2",
     period: 'Jul 2022',
-    description: "Attained the Dean's List for top 5% academic achievement in the cohort.",
+    description: "Attained the Dean's List for top 10% academic achievement in the cohort.",
   },
   {
     title: 'NUS Hack&Roll Winner',
