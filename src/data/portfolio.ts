@@ -65,7 +65,7 @@ const experiences: Experience[] = [
     period: '[Start Month YYYY] — Present',
     highlights: [
       'Built a digital twin of airport engineering assets: 7 services, 15 workers, 436 PRs.',
-      'Built an AI assistant on Amazon Bedrock with 60+ MCP tools and cited answers.',
+      'Built an AI assistant on Amazon Bedrock with 24 tools (15 over MCP) and cited answers.',
       'Built a knowledge graph that cut assistant tool calls 3x and latency by half.',
       'Scored asset health with Weibull models and detected anomalous readings hourly.',
       'Shipped 3 computer vision systems on NVIDIA Jetson.',
