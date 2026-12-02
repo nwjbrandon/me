@@ -117,7 +117,7 @@ const experiences: Experience[] = [
     period: 'Jan 2020 — Jul 2020',
     highlights: [
       'Built an NLP dashboard to clean chatbot data, saving 50% of manual effort.',
-      'Deployed it on Kubernetes on AWS.',
+      'Deployed the application on Kubernetes on AWS.',
     ],
     tags: ['NLP', 'Dashboards', 'Kubernetes', 'AWS'],
   },
