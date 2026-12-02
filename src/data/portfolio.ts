@@ -159,6 +159,11 @@ const projects: Project[] = [
 
 const awards: Award[] = [
   {
+    title: 'Japanese-Language Proficiency Test N3',
+    period: '2023',
+    description: 'Intermediate Japanese certification from The Japan Foundation.',
+  },
+  {
     title: "Dean's List, AY2021/2022 Semester 2",
     period: 'Jul 2022',
     description: 'Top 10% academic performance.',
