@@ -125,29 +125,6 @@ const experiences: Experience[] = [
 
 const projects: Project[] = [
   {
-    title: 'Ask E&D — AI Assistant for Airport Engineers',
-    context: 'Changi Airport Group',
-    period: '2026',
-    highlights: [
-      'Answers from live telemetry, documents and a knowledge graph.',
-      'Runs every tool call with the user’s own permissions.',
-      'Measured by an LLM-judged evaluation suite.',
-    ],
-    tags: ['Amazon Bedrock', 'MCP', 'RAG', 'Neptune', 'pgvector'],
-    link: null,
-  },
-  {
-    title: 'Baggage Induction Violation Detector',
-    context: 'Changi Airport Group',
-    period: '2025 — 2026',
-    highlights: [
-      'Tracks bags on the belt with YOLO and ByteTrack on NVIDIA Jetson.',
-      'Flags 6 violation types on a live dashboard.',
-    ],
-    tags: ['YOLO', 'ByteTrack', 'Edge AI', 'Jetson'],
-    link: null,
-  },
-  {
     title: 'Teleoperated Robotic Arm via 3D Pose Estimation',
     context: 'CG4001 B.Eng. Dissertation',
     period: 'Aug 2021 — Apr 2022',
