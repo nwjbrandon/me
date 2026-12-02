@@ -8,7 +8,7 @@ export function Awards() {
   const { awards } = portfolio;
 
   return (
-    <Section id="awards" index="04" title="Awards">
+    <Section id="awards" index="04" title="Awards and Certifications">
       <div className={styles.grid}>
         {awards.map((award, i) => (
           <Reveal key={award.title} className={styles.cell} delay={i * 70}>

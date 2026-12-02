@@ -21,17 +21,16 @@ const profile: Profile = {
   name: 'Brandon Ng',
   // Cycled through with a typewriter effect in the hero.
   roles: [
-    'Software Engineer',
+    'Data Engineer',
     'Machine Learning Engineer',
+    'AI Agent Builder',
     'Full-Stack Developer',
-    'NUS Master Student',
   ],
-  tagline: 'I build machine-learning systems and the products around them.',
+  tagline: 'I build production AI, from edge cameras to LLM agents.',
   about:
-    'I have industrial experience in full-stack development and machine learning, ' +
-    'spanning computer vision, OCR, and natural language processing. I also enjoy ' +
-    'managing projects and translating fuzzy user requirements into shipped features. ' +
-    "I'm comfortable across JavaScript, C++, Go, and Java — but Python is home.",
+    "I'm a Data Engineer at Changi Airport Group, where I built the digital twin of the " +
+    "airport's engineering assets and its AI assistant. Before that, I shipped computer vision " +
+    'at AI Singapore and NLP at Shopee and GovTech. I hold a Master of Computing in AI from NUS.',
   location: 'Singapore',
   email: 'nwjbrandon@gmail.com',
   // Drop a PDF into the `public/` folder and point this at it (e.g. '/resume.pdf'),
@@ -46,22 +45,40 @@ const socials: SocialLink[] = [
 ];
 
 const skills: SkillGroup[] = [
-  { label: 'Languages', items: ['Python', 'JavaScript / TypeScript', 'C++', 'Go', 'Java'] },
-  { label: 'Machine Learning', items: ['PyTorch', 'Computer Vision', 'NLP', 'OCR'] },
-  { label: 'Cloud & Infra', items: ['AWS', 'Terraform', 'Kubernetes', 'Docker'] },
-  { label: 'Web', items: ['React', 'Node.js', 'REST APIs'] },
+  { label: 'Languages', items: ['Python', 'TypeScript / JavaScript', 'SQL', 'C++', 'Go'] },
+  {
+    label: 'AI & ML',
+    items: ['LLM Agents', 'MCP', 'RAG', 'Knowledge Graphs', 'PyTorch', 'YOLO', 'Computer Vision', 'NLP'],
+  },
+  {
+    label: 'Data & Cloud',
+    items: ['AWS', 'Terraform', 'PostgreSQL / pgvector', 'MongoDB', 'Neptune', 'Docker', 'Kubernetes'],
+  },
+  { label: 'Web & Edge', items: ['React', 'FastAPI', 'NVIDIA Jetson', 'TensorRT'] },
 ];
 
 const experiences: Experience[] = [
   {
+    role: 'Data Engineer',
+    company: 'Changi Airport Group',
+    period: 'Jun 2024 — Present',
+    highlights: [
+      'Built a digital twin of airport engineering assets with React and FastAPI microservices on AWS.',
+      'Built an AI assistant on Amazon Bedrock using MCP tools, with cited answers.',
+      'Built a knowledge graph that cut assistant tool calls 3x and latency by half.',
+      'Scored asset health with Weibull models and detected anomalous readings hourly.',
+      'Shipped 3 computer vision systems on NVIDIA Jetson.',
+    ],
+    tags: ['LLM Agents', 'AWS', 'Terraform', 'Python', 'TypeScript', 'Computer Vision'],
+  },
+  {
     role: 'Software Engineer',
     company: 'AI Singapore',
-    period: 'Jun 2022 — Present',
+    period: 'Jun 2022 — Apr 2024',
     highlights: [
-      'Developed scalable computer-vision algorithms to support online exam grading.',
-      'Trained OCR models on self-annotated handwriting datasets.',
-      'Deployed AWS resources with Terraform, compliant with NUS IT security.',
-      'Demonstrated product features and gathered feedback and requirements.',
+      'Built computer vision to grade multiple-choice exam scripts.',
+      'Trained CRNN models to read handwriting with 95% accuracy.',
+      'Led DevOps with Terraform on AWS, cutting costs by 30%.',
     ],
     tags: ['Computer Vision', 'OCR', 'AWS', 'Terraform', 'Python'],
   },
@@ -70,8 +87,8 @@ const experiences: Experience[] = [
     company: 'Shopee',
     period: 'Dec 2021 — May 2022',
     highlights: [
-      'Extracted embeddings to cluster text with similar semantics in batches.',
-      'Performed model distillation to learn model weights with fewer parameters.',
+      'Clustered semantically similar text using embeddings.',
+      'Distilled a text classifier to 3x fewer parameters.',
     ],
     tags: ['NLP', 'Embeddings', 'Model Distillation', 'Python'],
   },
@@ -80,8 +97,8 @@ const experiences: Experience[] = [
     company: 'Augmentus',
     period: 'May 2021 — Sep 2021',
     highlights: [
-      'Trained object-detection models to locate object positions in images.',
-      'Created a training pipeline on AWS to queue and train models.',
+      'Trained object detection models.',
+      'Built an AWS pipeline to queue training jobs.',
     ],
     tags: ['Object Detection', 'AWS', 'Python'],
   },
@@ -90,8 +107,7 @@ const experiences: Experience[] = [
     company: 'GovTech',
     period: 'Dec 2020 — Mar 2021',
     highlights: [
-      'Trained a crowd-counting model to estimate the number of people in an image.',
-      'Deployed the model on a Jetson device to estimate crowd count from security cameras.',
+      'Deployed a crowd counting model on Jetson for security cameras.',
     ],
     tags: ['Crowd Counting', 'Edge AI', 'Jetson'],
   },
@@ -100,8 +116,8 @@ const experiences: Experience[] = [
     company: 'GovTech',
     period: 'Jan 2020 — Jul 2020',
     highlights: [
-      'Built a dashboard integrating NLP models for visualising and cleaning datasets.',
-      'Deployed the dashboard on a Kubernetes cluster on AWS.',
+      'Built an NLP dashboard to clean chatbot data, saving 50% of manual effort.',
+      'Deployed the application on Kubernetes on AWS.',
     ],
     tags: ['NLP', 'Dashboards', 'Kubernetes', 'AWS'],
   },
@@ -113,8 +129,7 @@ const projects: Project[] = [
     context: 'CG4001 B.Eng. Dissertation',
     period: 'Aug 2021 — Apr 2022',
     highlights: [
-      'Trained pose-estimation models to estimate 3D hand and body poses from images.',
-      'Integrated the models to remotely control a robotic arm.',
+      'Controlled a robotic arm remotely with 3D hand and body pose models.',
     ],
     tags: ['3D Pose Estimation', 'Robotics', 'PyTorch'],
     link: null,
@@ -124,8 +139,7 @@ const projects: Project[] = [
     context: 'CG4002 Computer Engineering Capstone',
     period: 'Jan 2021 — May 2021',
     highlights: [
-      'Performed time- and frequency-domain feature engineering on time-series data.',
-      'Trained a machine-learning model in PyTorch to classify dance moves.',
+      'Classified dance moves from wearable sensor data in PyTorch.',
     ],
     tags: ['Time Series', 'Feature Engineering', 'PyTorch', 'Wearables'],
     link: null,
@@ -135,8 +149,8 @@ const projects: Project[] = [
     context: 'Community Service Project',
     period: 'Jan 2019 — Aug 2019',
     highlights: [
-      'Led a group to promote experiential tourism for the Bengkala community.',
-      'Built a website for the community to update and share their stories.',
+      'Led a team promoting tourism for the Bengkala community.',
+      'Built a website for the community to share its stories.',
     ],
     tags: ['Web Development', 'Leadership', 'Community'],
     link: null,
@@ -145,24 +159,29 @@ const projects: Project[] = [
 
 const awards: Award[] = [
   {
+    title: 'Japanese-Language Proficiency Test N3',
+    period: '2023',
+    description: 'Intermediate Japanese certification from The Japan Foundation.',
+  },
+  {
     title: "Dean's List, AY2021/2022 Semester 2",
     period: 'Jul 2022',
-    description: "Attained the Dean's List for top 5% academic achievement in the cohort.",
+    description: 'Top 10% academic performance.',
   },
   {
     title: 'NUS Hack&Roll Winner',
     period: 'Jan 2022',
-    description: 'Awarded a winning project out of 206 teams at NUS Hack&Roll.',
+    description: 'Winning team out of 206.',
   },
   {
     title: 'CG4002 Capstone Commendation Letter',
     period: 'Dec 2021',
-    description: 'Received a commendation letter out of 92 students for the capstone project.',
+    description: 'Commended out of 92 students.',
   },
   {
     title: 'NUS Merit Scholarship',
     period: 'Jul 2018',
-    description: 'Awarded for outstanding academics, co-curriculars, and leadership.',
+    description: 'For academics, co-curriculars and leadership.',
   },
 ];
 
