@@ -61,8 +61,7 @@ const experiences: Experience[] = [
   {
     role: 'Data Engineer',
     company: 'Changi Airport Group',
-    // TODO: replace [Start Month YYYY] with the start date.
-    period: '[Start Month YYYY] — Present',
+    period: 'Jun 2024 — Present',
     highlights: [
       'Built a digital twin of airport engineering assets with React and FastAPI microservices on AWS.',
       'Built an AI assistant on Amazon Bedrock using MCP tools, with cited answers.',
