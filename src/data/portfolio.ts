@@ -64,7 +64,7 @@ const experiences: Experience[] = [
     // TODO: replace [Start Month YYYY] with the start date.
     period: '[Start Month YYYY] — Present',
     highlights: [
-      'Built a digital twin of airport engineering assets: 7 services, 15 workers, 436 PRs.',
+      'Built a digital twin of airport engineering assets with React and FastAPI microservices on AWS.',
       'Built an AI assistant on Amazon Bedrock with 24 tools (15 over MCP) and cited answers.',
       'Built a knowledge graph that cut assistant tool calls 3x and latency by half.',
       'Scored asset health with Weibull models and detected anomalous readings hourly.',
